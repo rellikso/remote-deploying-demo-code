@@ -1,0 +1,2 @@
+#!/bin/bash
+php $1/install/cli_install.php install --db_hostname $2 --db_username $3 --db_password $4 --db_database $5 --db_driver $6 --db_port $7 --db_prefix $8 --admin_username $9 --admin_password ${10} --admin_email ${11} --client_username ${12} --client_password ${13} --client_email ${14} --http_server ${15}
